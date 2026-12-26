@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Courting</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🧸%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lora:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="screen on" id="intro">
+  <h1 class="script">A little something for you</h1>
+  <p class="sub">When secrets are meant to be known</p>
+  <svg class="cat" viewBox="0 0 200 170" role="img" aria-label="Cute cat">
+    <circle cx="100" cy="100" r="70" fill="#ffc4cf"/>
+    <path d="M45 85 L52 40 L88 62Z M155 85 L148 40 L112 62Z" fill="#fff"/>
+    <ellipse cx="100" cy="112" rx="58" ry="48" fill="#fff"/>
+    <ellipse cx="66" cy="120" rx="13" ry="9" fill="#ff9fb3"/>
+    <ellipse cx="134" cy="120" rx="13" ry="9" fill="#ff9fb3"/>
+    <circle cx="76" cy="106" r="9" fill="#222"/><circle cx="124" cy="106" r="9" fill="#222"/>
+    <ellipse cx="100" cy="116" rx="5" ry="3.5" fill="#ff7d96"/>
+    <path d="M90 124 Q100 134 110 124" stroke="#222" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <text x="28" y="40" font-size="30">🌸</text><text x="92" y="24" font-size="28">🌺</text><text x="150" y="48" font-size="28">💠</text>
+  </svg>
+  <button class="link" data-go="menu">Tap here</button>
+</section>
+
+<section class="screen" id="menu">
+  <h1 class="script">A little something for you</h1>
+  <p class="sub">When secrets are meant to be known</p>
+  <div class="menu">
+    <button class="opt" data-go="flowers"><span class="ico">💐</span>Flowers for you</button>
+    <button class="opt" data-go="letter"><span class="ico">💌</span>My love letter</button>
+    <button class="opt" data-go="songs"><span class="ico">🧸</span>A song for you</button>
+  </div>
+</section>
+
+<section class="screen" id="flowers">
+  <div class="flower" id="fIcon"></div>
+  <h2 id="fName"></h2>
+  <p class="msg" id="fText"></p>
+  <button class="arrow" id="fNext" aria-label="Next">❯</button>
+</section>
+
+<section class="screen" id="letter">
+  <button class="envelope" id="env" aria-label="Open the letter">💌</button>
+  <p class="sub" id="envHint">Tap the envelope to open it</p>
+  <article class="letter" id="letterBody" hidden></article>
+  <button class="link" id="letterNext" hidden>Continue</button>
+  <button class="link" data-go="menu">Back</button>
+</section>
+
+<section class="screen" id="songs">
+  <h1 class="script">This song is for you!</h1>
+  <div class="song-player">
+    <div class="vinyl" role="img" aria-label="Spinning vinyl record"></div>
+    <div class="song-details">
+      <p class="song">Libu-Libong Buwan (Uuwian) by Kyle Raphael</p>
+      <a class="video-thumb" href="https://www.youtube.com/watch?v=8lbRDzhjqeM&list=RD8lbRDzhjqeM&start_radio=1" target="_blank" rel="noopener" aria-label="Watch Listen on YouTube">
+        <img src="https://img.youtube.com/vi/8lbRDzhjqeM/hqdefault.jpg" alt="Libu-Libong Buwan (Uuwian) video thumbnail">
+        <span>▶</span>
+      </a>
+    </div>
+  </div>
+  <button class="link" data-go="menu">Back</button>
+</section>
+
+<section class="screen" id="q1"><h2>I question still have a question…</h2></section>
+<section class="screen" id="q2"><h2 id="when"></h2></section>
+<section class="screen" id="q3"><h2 style="color:var(--soft)">I court you?</h2></section>
+
+<section class="screen" id="choice">
+  <div class="btnrow" id="row">
+    <button class="pill" id="yes">YES!</button>
+    <button type="button" class="or" id="or" aria-label="Choose YES">OR</button>
+    <button class="pill" id="no">NO..</button>
+  </div>
+</section>
+
+<section class="screen" id="yay">
+  <h1 class="script">Thank you for saying yes!</h1>
+  <p class="msg" id="yayText"></p>
+  <div class="flower">🧸💖</div>
+  <button class="link" data-go="choice">Back</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
